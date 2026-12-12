@@ -1,13 +1,13 @@
 name = "RFTools Builder"
-filename = "rftoolsbuilder-1.20-6.0.4.jar"
+filename = "rftoolsbuilder-1.20-6.0.14.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0IclJLr/versions/8mIUaono/rftoolsbuilder-1.20-6.0.4.jar"
-hash-format = "sha1"
-hash = "da893d305f63e094c4884b1003268a5de4b9e35a"
+url = "https://cdn.modrinth.com/data/e0IclJLr/versions/lewah3ec/rftoolsbuilder-1.20-6.0.14.jar"
+hash-format = "sha512"
+hash = "53c695a2c142c360276c8b10346e64f1cd5cd1e6d04cf1a94912fda5075f8cb940b8b8bd795076456e4eade3625ac4262d76dff921d125803ddc7d5c42955e41"
 
 [update]
 [update.modrinth]
 mod-id = "e0IclJLr"
-version = "8mIUaono"
+version = "lewah3ec"
