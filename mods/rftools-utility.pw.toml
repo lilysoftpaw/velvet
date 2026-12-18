@@ -1,13 +1,13 @@
 name = "RFTools Utility"
-filename = "rftoolsutility-1.20-6.0.5.jar"
+filename = "rftoolsutility-1.20-6.0.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7n3HbHSE/versions/v85dnRYJ/rftoolsutility-1.20-6.0.5.jar"
-hash-format = "sha1"
-hash = "2864342045a2c598034e98d3a0f3f8d347aa0080"
+url = "https://cdn.modrinth.com/data/7n3HbHSE/versions/KCGzWAPi/rftoolsutility-1.20-6.0.11.jar"
+hash-format = "sha512"
+hash = "707898e3a5e2e9b95b456a9445e669980f35dc69da1de508e30fb5af9dc88ab07391da88a599b1b9b17864027f1b9be392e1365881e511963f18e50139991fe7"
 
 [update]
 [update.modrinth]
 mod-id = "7n3HbHSE"
-version = "v85dnRYJ"
+version = "KCGzWAPi"
