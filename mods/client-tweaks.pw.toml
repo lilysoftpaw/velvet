@@ -1,13 +1,13 @@
 name = "Client Tweaks"
-filename = "clienttweaks-forge-1.20-11.1.0.jar"
+filename = "clienttweaks-forge-1.20.1-11.1.12.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/vPNqo58Q/versions/7Zzx91AW/clienttweaks-forge-1.20-11.1.0.jar"
-hash-format = "sha1"
-hash = "f46ab635dfb286443581a24d2162b4ab442dbf83"
+url = "https://cdn.modrinth.com/data/vPNqo58Q/versions/huFrvihX/clienttweaks-forge-1.20.1-11.1.12.jar"
+hash-format = "sha512"
+hash = "40075a4361bd28233f18d97cc34e74194a563439a552288453e172e15fc3951c3b0a1ff86f95b05e17d8998aa7f4f23c616daef59f6d46ed97ae030e1bc9bfd7"
 
 [update]
 [update.modrinth]
 mod-id = "vPNqo58Q"
-version = "7Zzx91AW"
+version = "huFrvihX"
