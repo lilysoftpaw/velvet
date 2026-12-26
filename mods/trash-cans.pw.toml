@@ -1,13 +1,13 @@
 name = "Trash Cans"
-filename = "trashcans-1.0.18b-forge-mc1.20.jar"
+filename = "trashcans-1.1.3.1-forge-mc1.20.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4QrnfueM/versions/Q0Ym1HHm/trashcans-1.0.18b-forge-mc1.20.jar"
-hash-format = "sha1"
-hash = "4bc991b861a981921d06b731368239ce6ea571d3"
+url = "https://cdn.modrinth.com/data/4QrnfueM/versions/XgFqNjeU/trashcans-1.1.3.1-forge-mc1.20.4.jar"
+hash-format = "sha512"
+hash = "dba5f39e3a244dce07cd081b0a67286e00fc08aaf294877714437c8e496401c527bb581333283bc604c0c6a7780304afb00dd6ba12a190d916d368ae51a0318a"
 
 [update]
 [update.modrinth]
 mod-id = "4QrnfueM"
-version = "Q0Ym1HHm"
+version = "XgFqNjeU"
