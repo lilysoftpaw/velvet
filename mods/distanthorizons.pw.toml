@@ -1,13 +1,13 @@
 name = "Distant Horizons"
-filename = "DistantHorizons-2.0.1-a-1.20.1.jar"
+filename = "DistantHorizons-3.5.0-1.20.1-fabric-forge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/uCdwusMi/versions/fAVxiMK6/DistantHorizons-2.0.1-a-1.20.1.jar"
-hash-format = "sha1"
-hash = "b42adab2ec0a2919db552a7acbe71196eb6e183c"
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/RGAfD4UQ/DistantHorizons-3.5.0-1.20.1-fabric-forge.jar"
+hash-format = "sha512"
+hash = "0c4d033beb5a38ec2aef54686f52198199c0cb1e49d27d26d9903ac7f8c591e73c69c672e7f21553de64d4bdaf65019803b8e1de22de552fab77e1a7a46b4c25"
 
 [update]
 [update.modrinth]
 mod-id = "uCdwusMi"
-version = "fAVxiMK6"
+version = "RGAfD4UQ"

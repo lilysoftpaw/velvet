@@ -1,13 +1,13 @@
 name = "CreativeCore"
-filename = "CreativeCore_FORGE_v2.11.25_mc1.20.1.jar"
+filename = "CreativeCore_FORGE_v2.12.44_mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/ERTYohOX/CreativeCore_FORGE_v2.11.25_mc1.20.1.jar"
-hash-format = "sha1"
-hash = "c6700d5b71cb9bd910079abb85f48d76bdafe6a9"
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/9rOgHPOe/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar"
+hash-format = "sha512"
+hash = "f87cd347d5669f35b103bc5a812332209df2c78b4ea2d808c865c9341c03967dd491b22f20d4357352599fe216b6fec83270454f556a1405625268d5f0b79d32"
 
 [update]
 [update.modrinth]
 mod-id = "OsZiaDHq"
-version = "ERTYohOX"
+version = "9rOgHPOe"

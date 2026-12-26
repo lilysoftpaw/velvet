@@ -1,13 +1,13 @@
 name = "SuperMartijn642's Core Lib"
-filename = "supermartijn642corelib-1.1.17-forge-mc1.20.1.jar"
+filename = "supermartijn642corelib-1.1.30-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rOUBggPv/versions/U92Le4sE/supermartijn642corelib-1.1.17-forge-mc1.20.1.jar"
-hash-format = "sha1"
-hash = "f2c3d1aa0bef8663700b9438f789c15cfd72137d"
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/yVTpqu7i/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "21b5292aa0d058a43e26c9a4cfc2a1a8be8a704545ce50df86000adfb6ff00869aa1e6adead1720db8cfc34824d9f4095e9e11afc29ceef27c0e8c6017763627"
 
 [update]
 [update.modrinth]
 mod-id = "rOUBggPv"
-version = "U92Le4sE"
+version = "yVTpqu7i"

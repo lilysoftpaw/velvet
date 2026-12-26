@@ -1,13 +1,13 @@
 name = "Cooking for Blockheads"
-filename = "cookingforblockheads-forge-1.20.1-16.0.3.jar"
+filename = "cookingforblockheads-forge-1.20.1-16.0.17.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vJnhuDde/versions/QVszaOop/cookingforblockheads-forge-1.20.1-16.0.3.jar"
-hash-format = "sha1"
-hash = "c3dfebfbaa8cac5e82160a650b49165491b7b264"
+url = "https://cdn.modrinth.com/data/vJnhuDde/versions/TnEc2M44/cookingforblockheads-forge-1.20.1-16.0.17.jar"
+hash-format = "sha512"
+hash = "62e917f02460eb194d1ba09ed0ca91f0a32bf2eb8f5fe957f40c4f7facdac70a284f66b18aec0b2bb32b8fcb64969ff6f8499cc3a3a794c22af18e2383942135"
 
 [update]
 [update.modrinth]
 mod-id = "vJnhuDde"
-version = "QVszaOop"
+version = "TnEc2M44"
