@@ -1,13 +1,13 @@
 name = "XNet"
-filename = "xnet-1.20-6.0.2.jar"
+filename = "xnet-1.20-6.1.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iu1jkWqa/versions/v7egKLKS/xnet-1.20-6.0.2.jar"
-hash-format = "sha1"
-hash = "b7da5815815cfa0d1090a7436f61c2207496c107"
+url = "https://cdn.modrinth.com/data/iu1jkWqa/versions/Mq6CMx8h/xnet-1.20-6.1.11.jar"
+hash-format = "sha512"
+hash = "0e5013ed74cc4db1c92838363e4d31a353847aa03c7e870e30eb94aa8f07020b7de282575c57fa7363ee7b7a9c21b6f7723264a0b7d233c37b4a663e8f503125"
 
 [update]
 [update.modrinth]
 mod-id = "iu1jkWqa"
-version = "v7egKLKS"
+version = "Mq6CMx8h"

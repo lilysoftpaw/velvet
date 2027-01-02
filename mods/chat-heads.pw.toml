@@ -1,13 +1,13 @@
 name = "Chat Heads"
-filename = "chat_heads-0.10.32-forge-1.20.jar"
+filename = "chat_heads-0.15.9-forge-1.20.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/xSjLtVeN/chat_heads-0.10.32-forge-1.20.jar"
-hash-format = "sha1"
-hash = "2aa3a8e51361a32c4213bf23f91287731b347cbb"
+url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/mP0PLqyO/chat_heads-0.15.9-forge-1.20.jar"
+hash-format = "sha512"
+hash = "7c5ce4c02045467186ceaf0b5b477fafad46a5bc6df9723f3488d5c7a657c810cd99ec2511f4c8d237282d04771fce9d4d560d910e200c57640f9bb33a430607"
 
 [update]
 [update.modrinth]
 mod-id = "Wb5oqrBJ"
-version = "xSjLtVeN"
+version = "mP0PLqyO"

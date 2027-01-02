@@ -1,13 +1,13 @@
 name = "RFTools Storage"
-filename = "rftoolsstorage-1.20-5.0.2.jar"
+filename = "rftoolsstorage-1.20-5.0.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/tx4M6qRg/versions/XMT7Fj1v/rftoolsstorage-1.20-5.0.2.jar"
-hash-format = "sha1"
-hash = "49648a58a8ab9265378074d0a57a1e6951b15029"
+url = "https://cdn.modrinth.com/data/tx4M6qRg/versions/CRSdhW6T/rftoolsstorage-1.20-5.0.8.jar"
+hash-format = "sha512"
+hash = "6d8f5972945fc3937c41202c49e531d41d3ac382c16a3280535d26cea604ef8624a6eeca77c8c485c6cdd783dce5401d14e896508e87b71bad2d240a95109277"
 
 [update]
 [update.modrinth]
 mod-id = "tx4M6qRg"
-version = "XMT7Fj1v"
+version = "CRSdhW6T"

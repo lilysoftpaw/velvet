@@ -1,13 +1,13 @@
 name = "Wavey Capes"
-filename = "waveycapes-forge-1.4.4-mc1.20.1.jar"
+filename = "waveycapes-forge-1.11.4-mc1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/kYuIpRLv/versions/NefLmBL2/waveycapes-forge-1.4.4-mc1.20.1.jar"
-hash-format = "sha1"
-hash = "e07069cc52a580a66bfd6b6fcb29b81f89f006e2"
+url = "https://cdn.modrinth.com/data/kYuIpRLv/versions/2fnR8nuw/waveycapes-forge-1.11.4-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "4dc3a625ba2068b15c5f9df1b2eecf7cba075b1742aaa4e597d4de93c41a1e2ca50f982ee8bd01b0b1a0717591ede42cdab9705560dfc4afe7ed49993e588b54"
 
 [update]
 [update.modrinth]
 mod-id = "kYuIpRLv"
-version = "NefLmBL2"
+version = "2fnR8nuw"

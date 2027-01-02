@@ -1,13 +1,13 @@
 name = "RFTools Base"
-filename = "rftoolsbase-1.20-5.0.2.jar"
+filename = "rftoolsbase-1.20-5.0.10.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hIO8IsD8/versions/SybYUK3U/rftoolsbase-1.20-5.0.2.jar"
-hash-format = "sha1"
-hash = "2acd5750e5f0c6ccad254c42a2b85fd2c31f2488"
+url = "https://cdn.modrinth.com/data/hIO8IsD8/versions/536LGKYq/rftoolsbase-1.20-5.0.10.jar"
+hash-format = "sha512"
+hash = "57a3b6e3ce4bcb241798b7315ab8deb41e64c511b803ba65fc55859fa18fee64f654aa44e4a253877bbb17c95f8c08b2259d9c89256fc7bfce911927479f027d"
 
 [update]
 [update.modrinth]
 mod-id = "hIO8IsD8"
-version = "SybYUK3U"
+version = "536LGKYq"
