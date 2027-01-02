@@ -1,13 +1,13 @@
 name = "RFTools Power"
-filename = "rftoolspower-1.20-6.0.1.jar"
+filename = "rftoolspower-1.20-6.0.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YWbLuPa1/versions/LUyaMcKr/rftoolspower-1.20-6.0.1.jar"
-hash-format = "sha1"
-hash = "75401ebd608c1acff7fae179639125997346a74f"
+url = "https://cdn.modrinth.com/data/YWbLuPa1/versions/pq06bgDL/rftoolspower-1.20-6.0.7.jar"
+hash-format = "sha512"
+hash = "dbb2feec78822aac8e9c3e1f2a8d01321042f56b6db5d5da294ef47f66e55e9b8bf0ff0ad3f7e2d3b1d8048a06ef819dc6e22010de46599e4f4b6fb84178a6ee"
 
 [update]
 [update.modrinth]
 mod-id = "YWbLuPa1"
-version = "LUyaMcKr"
+version = "pq06bgDL"

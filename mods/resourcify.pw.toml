@@ -1,13 +1,13 @@
 name = "Resourcify"
-filename = "Resourcify (1.20-1.20.1-forge)-1.3.1.jar"
+filename = "Resourcify (1.20.1-forge)-1.8.10.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/RLzHAoZe/versions/v18GmGGe/Resourcify%20%281.20-1.20.1-forge%29-1.3.1.jar"
-hash-format = "sha1"
-hash = "d9caae66bcd09e7d66123b7bf3e6521c01466e03"
+url = "https://cdn.modrinth.com/data/RLzHAoZe/versions/WKaBAtFy/Resourcify%20%281.20.1-forge%29-1.8.10.jar"
+hash-format = "sha512"
+hash = "55022c8705b01a643df455d8ae45e8d06d6a76f5115f6303a99297022b0f39d2db058872903551ecd73fe9745c6c0b07ad956502f4a2e14fa66e2060d493095e"
 
 [update]
 [update.modrinth]
 mod-id = "RLzHAoZe"
-version = "v18GmGGe"
+version = "WKaBAtFy"
